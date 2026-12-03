@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Reanimated StatusBar Repro",
+    "slug": "reanimated-statusbar-repro",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.repro.reanimatedstatusbar"
+    },
+    "ios": {
+      "bundleIdentifier": "com.repro.reanimatedstatusbar"
+    }
+  }
+}
